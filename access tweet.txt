@@ -1,0 +1,34 @@
+bearer token
+AAAAAAAAAAAAAAAAAAAAANCCCwEAAAAAuqdMufjGqt5VZ13cr0OnMISZJzc%3DxtAh3CUfydWvEkZDvxkLdQFeoYaHyFYe09f4AoAQIwGXmsZp4O
+
+
+
+
+
+
+access token
+1191359367687352320-8I5R8Oc7NwoyKMcoE5VltbDZ5Fov1j
+
+
+
+
+
+
+access token secret
+
+65reCDsuQDXJ2ECoWpZrcJLVLDuAOydaTVZsCD1hmybbZ
+
+
+api key
+gSGkpKtCRW8fWE7x67IopWJKT
+
+api secret key
+CotpnKdB3CLqdQN34fSLjtvFXa7wlVnKMnxcZRLt797Hy9922X
+
+
+cliente id 
+eGxEUWFBVTJtRFk1dVBxVlR4WFg6MTpjaQ
+
+
+cliente secret
+BZPasa5TLP7mDilJYSUC2CfHWVbT_nE_2lVGGOhXBI70hgC9OB

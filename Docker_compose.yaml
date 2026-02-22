@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  twitter-bot:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      # Horários em UTC (Brasil = UTC+0 + 3h). Ex: postar 9h BRT = 12:00 aqui
+      SCHEDULED_TIMES: "12:00,21:00"
+    volumes:
+      # Edite tweets.json sem precisar rebuildar
+      - ./tweets.json:/app/tweets.json
