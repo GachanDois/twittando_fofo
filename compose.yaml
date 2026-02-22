@@ -8,7 +8,7 @@ services:
       - .env
     environment:
       # Horários em UTC (Brasil = UTC+0 + 3h). Ex: postar 9h BRT = 12:00 aqui
-      SCHEDULED_TIMES: "12:00,21:00"
+      SCHEDULED_TIMES: "23:00"
     volumes:
       # Edite tweets.json sem precisar rebuildar
       - ./tweets.json:/app/tweets.json
